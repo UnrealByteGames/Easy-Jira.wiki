@@ -1,12 +1,9 @@
 # Easy Jira
 
-Easy Jira allow you to easy implement a feedback system for your game in less than 5 minutes. These are some of the features:
+Easy Jira allow you to easy implement a feedback system for your game in less than 5 minutes.
 
-In-game issues creation to a specific project.
-Import Issue Types.
-Attach the unity log file to the issue.
-Upload screenshots.
+# **IMPORTANT INFORMATION**
+# *The documentation was migrated to:*
 
-## Support
-If you have any question or issue, please contact us: support@unrealbyte.com
-For information about planned updates, please visit the Roadmap page
+https://unrealbyte.atlassian.net/wiki/spaces/EJ/pages/109117514/Getting+started
+
